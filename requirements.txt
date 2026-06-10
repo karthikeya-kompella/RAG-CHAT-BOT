@@ -1,0 +1,35 @@
+# ResearchRAG v2 dependencies
+
+# Core framework
+fastapi==0.115.0
+uvicorn[standard]==0.30.6
+python-multipart==0.0.9
+
+# Rate limiting
+slowapi==0.1.9
+
+# LangChain ecosystem
+langchain==0.3.0
+langchain-core==0.3.0
+langchain-openai==0.2.0
+langchain-chroma==0.1.4
+langchain-community==0.3.0
+
+# Vector DB
+chromadb==0.5.11
+
+# Document loading
+pypdf==4.3.1
+
+# Local embeddings (free, no API key)
+sentence-transformers==3.1.1
+torch==2.4.1               # CPU is fine
+
+# Hybrid search
+rank-bm25==0.2.2
+
+# Redis cache (optional but recommended)
+redis==5.0.8
+
+# Env vars
+python-dotenv==1.0.1

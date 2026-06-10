@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.env
+venv/
+ENV/
+.env.*
+*.sqlite3
+*.db
+*.log
+*.pot
+*.pyc
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Data and cache
+data/
+
+# Notebook checkpoints
+.ipynb_checkpoints/
